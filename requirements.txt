@@ -1,0 +1,17 @@
+streamlit>=1.65,<2
+langgraph>=1.2,<2
+langchain-core>=1.6,<2
+langchain-anthropic>=1.7,<2
+langchain-openai>=1.7,<2          # used for Gemini / Groq / OpenAI (OpenAI-compatible endpoints)
+pydantic>=2.5,<3
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
+pypdf>=5,<8
+pinecone>=7            # only used when VECTOR_BACKEND=pinecone
+langsmith>=0.3         # tracing, switched on with LANGSMITH_TRACING=true
+psycopg[binary]>=3.2   # Postgres (Supabase) for saved chats
+Authlib>=1.3.2         # required by Streamlit's st.login (Google sign-in)
+
+# Local embedding and reranker models (USE_DENSE_EMBEDDINGS / USE_RERANKER)
+fastembed>=0.5

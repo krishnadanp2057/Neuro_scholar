@@ -1,0 +1,331 @@
+[
+ {
+  "id": "q01",
+  "question": "How does sleep deprivation affect hippocampal memory consolidation?",
+  "reference": "Sleep deprivation impairs hippocampal encoding and consolidation; slow-wave sleep replay supports transfer of memories to cortex.",
+  "expected_terms": [
+   "sleep",
+   "hippocamp",
+   "memory",
+   "consolidation"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q02",
+  "question": "What is the role of dopamine neurons in reward prediction error?",
+  "reference": "Midbrain dopamine neurons signal the difference between received and expected reward, which drives reinforcement learning.",
+  "expected_terms": [
+   "dopamine",
+   "reward",
+   "prediction error"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q03",
+  "question": "How do astrocytes regulate synaptic plasticity?",
+  "reference": "Astrocytes take up neurotransmitters and release gliotransmitters such as D-serine and ATP, modulating synaptic strength and plasticity.",
+  "expected_terms": [
+   "astrocyte",
+   "synap",
+   "plasticity"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q04",
+  "question": "What are the neural mechanisms of working memory in the prefrontal cortex?",
+  "reference": "Prefrontal neurons show persistent activity and dynamic population coding that hold information over delays.",
+  "expected_terms": [
+   "prefrontal",
+   "working memory",
+   "persistent"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q05",
+  "question": "How do grid cells in the entorhinal cortex support spatial navigation?",
+  "reference": "Grid cells fire in hexagonal patterns and provide a metric for position and path integration.",
+  "expected_terms": [
+   "grid",
+   "entorhinal",
+   "navigation"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q06",
+  "question": "What is the role of microglia in synaptic pruning during development?",
+  "reference": "Microglia engulf weaker synapses, using complement signalling, shaping circuit refinement.",
+  "expected_terms": [
+   "microglia",
+   "pruning",
+   "synap"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q07",
+  "question": "How does long-term potentiation relate to learning and memory formation?",
+  "reference": "LTP is a lasting strengthening of synapses, dependent on NMDA receptors, and is a leading cellular model of memory.",
+  "expected_terms": [
+   "potentiation",
+   "learning",
+   "memory"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q08",
+  "question": "What does the evidence say about adult hippocampal neurogenesis in humans?",
+  "reference": "Evidence is disputed: some studies report ongoing neurogenesis in the adult dentate gyrus, others find it declines sharply or is absent.",
+  "expected_terms": [
+   "neurogenesis",
+   "hippocamp",
+   "adult"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q09",
+  "question": "How do sleep spindles relate to memory retention?",
+  "reference": "Spindle density correlates with overnight retention and is coupled to slow oscillations during consolidation.",
+  "expected_terms": [
+   "spindle",
+   "sleep",
+   "memory"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q10",
+  "question": "What is the function of the default mode network and how does it change with aging?",
+  "reference": "The DMN supports self-referential and internal thought; its connectivity decreases with age and in dementia.",
+  "expected_terms": [
+   "default mode",
+   "network",
+   "aging"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q11",
+  "question": "How does stress affect amygdala-prefrontal connectivity?",
+  "reference": "Stress increases amygdala reactivity and weakens prefrontal regulation, reducing top-down control.",
+  "expected_terms": [
+   "stress",
+   "amygdala",
+   "prefrontal"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q12",
+  "question": "What role does the cerebellum play in cognition beyond motor control?",
+  "reference": "The cerebellum contributes to language, attention, working memory and emotion through loops with association cortex.",
+  "expected_terms": [
+   "cerebell",
+   "cognit"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q13",
+  "question": "How does deep brain stimulation work for Parkinson's disease?",
+  "reference": "DBS of the subthalamic nucleus or globus pallidus modulates abnormal basal ganglia circuit activity and improves motor symptoms.",
+  "expected_terms": [
+   "deep brain stimulation",
+   "parkinson",
+   "subthalamic"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q14",
+  "question": "What is the role of amyloid-beta and tau in Alzheimer's disease?",
+  "reference": "Amyloid plaques and tau tangles are core pathologies; tau spread correlates more closely with cognitive decline.",
+  "expected_terms": [
+   "amyloid",
+   "tau",
+   "alzheimer"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q15",
+  "question": "How does the gut microbiome influence brain function?",
+  "reference": "Microbes affect the brain through vagal, immune and metabolite pathways such as short-chain fatty acids.",
+  "expected_terms": [
+   "microbio",
+   "gut",
+   "brain"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q16",
+  "question": "What are the mechanisms of antidepressant action of ketamine?",
+  "reference": "Ketamine blocks NMDA receptors, triggering glutamate surge, BDNF and mTOR signalling and rapid synaptogenesis.",
+  "expected_terms": [
+   "ketamine",
+   "nmda",
+   "antidepressant"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q17",
+  "question": "How do place cells form and remap in the hippocampus?",
+  "reference": "Place cells fire at specific locations; remapping changes their firing in new contexts, driven by sensory and grid inputs.",
+  "expected_terms": [
+   "place cell",
+   "hippocamp",
+   "remapping"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q18",
+  "question": "What is the role of the thalamic reticular nucleus in attention?",
+  "reference": "The reticular nucleus gates thalamocortical transmission, and filters sensory information for attention and sleep rhythms.",
+  "expected_terms": [
+   "thalamic reticular",
+   "attention",
+   "thalam"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q19",
+  "question": "How does optogenetics enable causal circuit manipulation?",
+  "reference": "Light-sensitive opsins let researchers activate or silence defined neurons with millisecond precision to test causal roles.",
+  "expected_terms": [
+   "optogenetic",
+   "opsin",
+   "circuit"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q20",
+  "question": "What is the neural basis of fear extinction?",
+  "reference": "Extinction forms a new inhibitory memory involving ventromedial prefrontal cortex, amygdala and hippocampus.",
+  "expected_terms": [
+   "extinction",
+   "fear",
+   "amygdala"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q21",
+  "question": "How does the blood-brain barrier regulate drug delivery to the brain?",
+  "reference": "Tight junctions and efflux transporters limit entry of most molecules; strategies include receptor-mediated transport and focused ultrasound.",
+  "expected_terms": [
+   "blood-brain barrier",
+   "transport",
+   "drug"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q22",
+  "question": "What is the role of oscillations such as theta and gamma in memory?",
+  "reference": "Theta-gamma coupling organises neural firing sequences in hippocampus and cortex for encoding and retrieval.",
+  "expected_terms": [
+   "theta",
+   "gamma",
+   "memory"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q23",
+  "question": "How do mirror neurons relate to action understanding?",
+  "reference": "Mirror neurons fire during execution and observation of actions; their role in understanding intentions is debated.",
+  "expected_terms": [
+   "mirror neuron",
+   "action"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q24",
+  "question": "What is the effect of chronic pain on brain structure and connectivity?",
+  "reference": "Chronic pain alters grey matter and connectivity in prefrontal, insular and limbic regions.",
+  "expected_terms": [
+   "chronic pain",
+   "connectivity",
+   "brain"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q25",
+  "question": "How does synaptic scaling maintain homeostasis of neural activity?",
+  "reference": "Neurons adjust synaptic strengths multiplicatively through AMPA receptor changes to stabilise firing rates.",
+  "expected_terms": [
+   "homeostatic",
+   "scaling",
+   "synap"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q26",
+  "question": "What are the neural correlates of consciousness?",
+  "reference": "Candidate correlates involve posterior cortical hot zone and frontoparietal networks; theories such as global workspace and integrated information compete.",
+  "expected_terms": [
+   "consciousness",
+   "correlate",
+   "cortex"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q27",
+  "question": "How does exercise influence adult brain plasticity and cognition?",
+  "reference": "Exercise raises BDNF, supports hippocampal volume and neurogenesis, and improves memory in adults.",
+  "expected_terms": [
+   "exercise",
+   "bdnf",
+   "hippocamp"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q28",
+  "question": "What is the role of the locus coeruleus-noradrenaline system in arousal and memory?",
+  "reference": "Locus coeruleus neurons release noradrenaline to regulate arousal, attention and memory consolidation.",
+  "expected_terms": [
+   "locus coeruleus",
+   "noradrenaline",
+   "arousal"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q29",
+  "question": "How are deep neural networks used to model the visual cortex?",
+  "reference": "Convolutional networks trained on object recognition predict neural responses in ventral stream areas such as V4 and IT.",
+  "expected_terms": [
+   "deep neural network",
+   "visual cortex",
+   "ventral"
+  ],
+  "reference_reviewed": false
+ },
+ {
+  "id": "q30",
+  "question": "What mechanisms underlie epileptic seizure generation?",
+  "reference": "Seizures arise from excessive synchronous firing due to an imbalance between excitation and inhibition and altered ion channels.",
+  "expected_terms": [
+   "seizure",
+   "epilep",
+   "inhibition"
+  ],
+  "reference_reviewed": false
+ }
+]

@@ -1,0 +1,12 @@
+services:
+  neuroscholar:
+    build: .
+    ports:
+      - "7860:7860"
+    env_file:
+      - .env            # keys stay on your machine; .env is not copied into the image
+    volumes:
+      - ./data:/app/data   # keeps the paper cache between restarts
+      # Google sign-in settings stay outside the image. Uncomment if you use sign-in:
+      # - ./.streamlit/secrets.toml:/app/.streamlit/secrets.toml:ro
+    restart: unless-stopped
